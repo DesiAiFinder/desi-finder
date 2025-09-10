@@ -1,0 +1,26 @@
+[
+  {
+    "id": "d1",
+    "title": "BOGO on Chaat",
+    "source": "Desi District",
+    "category": "Food",
+    "price": "$5 off",
+    "link": "https://www.desidistrict.com/"
+  },
+  {
+    "id": "d2",
+    "title": "Festival Sweets Combo",
+    "source": "Local Mithai",
+    "category": "Food",
+    "price": "$12",
+    "link": "https://example.com/deal2"
+  },
+  {
+    "id": "d3",
+    "title": "Flights: Dallas \u2192 Mumbai",
+    "source": "Travel Desk",
+    "category": "Travel",
+    "price": "from $600",
+    "link": "https://example.com/deal3"
+  }
+]

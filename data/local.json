@@ -1,0 +1,27 @@
+{
+  "city": "Frisco, TX (sample \u2014 edit for your city)",
+  "utilities": [
+    {
+      "name": "City of Frisco Utilities (Billing)",
+      "phone": "972-292-5575",
+      "url": "https://www.friscotexas.gov/319/Utility-Billing"
+    },
+    {
+      "name": "Oncor (Electric Outage)",
+      "phone": "888-313-4747",
+      "url": "https://www.oncor.com/"
+    }
+  ],
+  "trash_pickup": {
+    "how_to_find": "Use the City GIS & Bulk/Recycle schedule finder",
+    "url": "https://www.friscotexas.gov/1571/GIS-Maps"
+  },
+  "fire_non_emergency": {
+    "phone": "972-292-6300",
+    "url": "https://www.friscotexas.gov/261/Fire-Department"
+  },
+  "police_non_emergency": {
+    "phone": "972-292-6010",
+    "url": "https://www.friscotexas.gov/283/Police"
+  }
+}
